@@ -1,0 +1,60 @@
+.card {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 1.4rem;
+  border: 1px solid rgba(40, 54, 58, 0.1);
+  background:
+    radial-gradient(circle at top right, rgba(143, 176, 171, 0.18), transparent 30%),
+    rgba(249, 251, 250, 0.92);
+}
+
+.prompt {
+  margin: 0;
+  font-weight: 600;
+}
+
+.options {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0.95rem 1rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(40, 54, 58, 0.12);
+  background: rgba(255, 255, 255, 0.88);
+  font: inherit;
+  text-align: left;
+}
+
+.optionActive,
+.option:hover,
+.option:focus-visible {
+  background: rgba(122, 168, 190, 0.14);
+}
+
+.feedback {
+  padding: 0.9rem 1rem;
+  border-radius: 1rem;
+}
+
+.feedback strong {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.feedback p {
+  margin: 0;
+}
+
+.feedbackGood {
+  background: rgba(142, 171, 154, 0.24);
+}
+
+.feedbackSoft {
+  background: rgba(194, 165, 103, 0.18);
+}

@@ -1,0 +1,50 @@
+.footer {
+  margin-top: 4rem;
+  padding: 2.5rem 0 3.5rem;
+  border-top: 1px solid rgba(40, 54, 58, 0.08);
+  background:
+    radial-gradient(circle at top left, rgba(149, 182, 177, 0.12), transparent 45%),
+    rgba(255, 252, 246, 0.7);
+}
+
+.grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: start;
+}
+
+.kicker {
+  margin: 0 0 0.4rem;
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.copy {
+  max-width: 34rem;
+  margin: 0;
+}
+
+.links {
+  display: grid;
+  gap: 0.55rem;
+  justify-items: start;
+}
+
+.links a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.links a:hover,
+.links a:focus-visible {
+  text-decoration: underline;
+}
+
+@media (max-width: 720px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

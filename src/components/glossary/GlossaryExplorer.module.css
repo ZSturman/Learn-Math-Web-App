@@ -1,0 +1,63 @@
+.wrapper {
+  display: grid;
+  gap: 1rem;
+}
+
+.searchLabel {
+  font-weight: 600;
+}
+
+.search {
+  width: min(34rem, 100%);
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(40, 54, 58, 0.16);
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+  font: inherit;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+}
+
+.card {
+  padding: 1.2rem;
+  border: 1px solid rgba(40, 54, 58, 0.1);
+  border-radius: 1.4rem;
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.termLabel {
+  margin: 0 0 0.4rem;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+}
+
+.note {
+  padding: 0.75rem 0.85rem;
+  border-radius: 1rem;
+  background: rgba(242, 240, 232, 0.72);
+}
+
+.note strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.note p {
+  margin: 0;
+}
+
+.linkRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.linkRow a {
+  color: var(--ink);
+}

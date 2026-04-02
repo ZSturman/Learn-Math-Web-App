@@ -1,0 +1,43 @@
+.disclosure {
+  border-radius: 1.1rem;
+  border: 1px solid rgba(40, 54, 58, 0.1);
+  background: rgba(255, 255, 255, 0.72);
+  overflow: clip;
+}
+
+.summary {
+  cursor: pointer;
+  padding: 1rem 1.1rem;
+  font-weight: 600;
+  list-style: none;
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.summary::after {
+  content: "+";
+  float: right;
+  color: var(--ink-soft);
+}
+
+.disclosure[open] .summary::after {
+  content: "−";
+}
+
+.body {
+  padding: 0 1.1rem 1.1rem;
+}
+
+.example {
+  background: linear-gradient(180deg, rgba(221, 212, 190, 0.3), rgba(255, 255, 255, 0.72));
+}
+
+.formal {
+  background: linear-gradient(180deg, rgba(197, 217, 226, 0.28), rgba(255, 255, 255, 0.72));
+}
+
+.support {
+  background: linear-gradient(180deg, rgba(187, 214, 202, 0.28), rgba(255, 255, 255, 0.72));
+}

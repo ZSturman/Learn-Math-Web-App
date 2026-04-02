@@ -1,0 +1,94 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+*.local
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build / Output
+dist/
+build/
+out/
+target/
+coverage/
+.tmp/
+temp/
+.cache/
+.next
+
+# Package manager files
+.pnp/
+.pnp.js
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+
+# Java / JVM
+*.class
+.gradle/
+bin/
+
+# Go
+*.test
+coverage.out
+
+# Rust
+Cargo.lock
+
+# .NET
+obj/
+*.user
+*.rsuser
+*.suo
+
+# C / C++
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+*.a
+*.lib
+
+# Archives
+*.7z
+*.gz
+*.zip
+*.tar
+*.tgz
+*.bz2
+*.rar
+
+# Generated / Misc
+*.pid
+*.seed
+*.pid.lock
+*.tsbuildinfo

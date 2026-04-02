@@ -1,0 +1,175 @@
+.panel {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 1.4rem;
+  border: 1px solid rgba(40, 54, 58, 0.1);
+  background:
+    radial-gradient(circle at top left, rgba(194, 165, 103, 0.12), transparent 30%),
+    rgba(248, 250, 249, 0.92);
+}
+
+.controlsGrid {
+  display: grid;
+  gap: 0.85rem;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+}
+
+.control {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.control span {
+  font-weight: 600;
+}
+
+.control input,
+.control select {
+  width: 100%;
+}
+
+.graph {
+  width: 100%;
+  overflow: visible;
+}
+
+.graphBackdrop {
+  fill: rgba(255, 255, 255, 0.9);
+  stroke: rgba(40, 54, 58, 0.08);
+}
+
+.axis {
+  fill: none;
+  stroke: rgba(68, 92, 96, 0.28);
+  stroke-width: 1.2;
+}
+
+.curve,
+.curveMuted,
+.highlightLine,
+.highlightLineSvg,
+.vectorLine,
+.curveMutedLine {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 4;
+}
+
+.curve {
+  stroke: #4f8297;
+}
+
+.curveMuted {
+  stroke: #b48d4f;
+}
+
+.highlightLine,
+.highlightLineSvg {
+  stroke: #69946f;
+}
+
+.vectorLine {
+  stroke: #4f8297;
+}
+
+.curveMutedLine {
+  stroke: #b48d4f;
+}
+
+.point,
+.pointAccent {
+  stroke: white;
+  stroke-width: 2;
+}
+
+.point {
+  fill: #4f8297;
+}
+
+.pointAccent {
+  fill: #b48d4f;
+}
+
+.bar {
+  fill: rgba(79, 130, 151, 0.3);
+}
+
+.doubleGraph {
+  display: grid;
+  gap: 0.9rem;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+}
+
+.machineRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.machineCard {
+  min-width: 7rem;
+  padding: 0.9rem 1rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+  text-align: center;
+}
+
+.machineCard small {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--ink-soft);
+}
+
+.machineArrow {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  color: var(--ink-soft);
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.choiceButton {
+  padding: 0.7rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(40, 54, 58, 0.12);
+  background: rgba(255, 255, 255, 0.86);
+  font: inherit;
+}
+
+.choiceButtonActive {
+  background: rgba(79, 130, 151, 0.14);
+}
+
+.numberGrid {
+  display: grid;
+  gap: 0.65rem;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+}
+
+.numberRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem 0.85rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.86);
+}
+
+.helperText {
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.contour {
+  fill: none;
+  stroke: rgba(73, 110, 123, 0.25);
+  stroke-width: 2;
+}
