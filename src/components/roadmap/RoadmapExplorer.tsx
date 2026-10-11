@@ -41,12 +41,13 @@ export function RoadmapExplorer({ nodes }: { nodes: RoadmapNode[] }) {
 
   return (
     <div className={styles.wrapper}>
-      <div className={styles.controls} role="tablist" aria-label="Roadmap filters">
+      <div className={styles.controls} role="group" aria-label="Roadmap filters">
         {filterOptions.map((option) => (
           <button
             key={option.id}
             className={`${styles.filterButton} ${activePath === option.id ? styles.isActive : ""}`}
             onClick={() => setActivePath(option.id)}
+            aria-pressed={activePath === option.id}
             type="button"
           >
             {option.label}

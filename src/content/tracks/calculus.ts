@@ -149,7 +149,7 @@ export const calculusLessons: LessonMeta[] = [
         type: "interactive",
         title: "Try it",
         body: [
-          "Drag a point across the curve and watch the tangent tilt update.",
+          "Use the point slider to move across the curve and watch the tangent tilt update.",
           "Try guessing the sign of the derivative before you look: positive, negative, or nearly zero.",
         ],
         interactiveId: "derivative-viewer",

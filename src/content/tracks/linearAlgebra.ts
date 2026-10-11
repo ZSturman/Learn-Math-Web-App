@@ -41,7 +41,7 @@ export const linearAlgebraLessons: LessonMeta[] = [
         type: "interactive",
         title: "Try it",
         body: [
-          "Drag the tip of the vector and watch its coordinates, length, and direction update together.",
+          "Use the horizontal and vertical component sliders and watch the vector's coordinates, length, and direction update together.",
           "Then move the base point to see that the same vector can be drawn in different places.",
         ],
         interactiveId: "vector-playground",

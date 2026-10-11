@@ -33,10 +33,19 @@ export function GlossaryExplorer({ terms }: { terms: GlossaryTerm[] }) {
         id="glossary-search"
         className={styles.search}
         type="search"
+        aria-describedby="glossary-results"
         value={query}
         onChange={(event) => setQuery(event.target.value)}
         placeholder="Try derivative, vector, matrix, approximation..."
       />
+      <p id="glossary-results" role="status">
+        {filtered.length ? `${filtered.length} terms found.` : 'No terms found. Try another word or clear the search.'}
+      </p>
+      {query && (
+        <button className="button-secondary" type="button" onClick={() => setQuery('')}>
+          Clear search
+        </button>
+      )}
       <div className={styles.grid}>
         {filtered.map((term) => (
           <article className={styles.card} id={term.slug} key={term.slug}>

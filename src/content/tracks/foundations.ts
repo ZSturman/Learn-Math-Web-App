@@ -263,7 +263,7 @@ export const foundationsLessons: LessonMeta[] = [
         type: "interactive",
         title: "Try it",
         body: [
-          "Drag an arrow around the plane and watch how its coordinates change while the idea of the movement stays the same.",
+          "Use the component and arrow-base sliders to move an arrow around the plane and watch how its coordinates change while the idea of the movement stays the same.",
           "Try changing its starting point to feel the difference between an arrow-as-movement and a point-as-location.",
         ],
         interactiveId: "vector-playground",

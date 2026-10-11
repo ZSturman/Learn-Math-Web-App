@@ -15,17 +15,9 @@ interface LessonStepperProps {
 
 export function LessonStepper({ blocks, onFinish }: LessonStepperProps) {
   const prefersReducedMotion = useReducedMotion();
-  const [currentStep, setCurrentStep] = useState(() => {
-    if (typeof window !== "undefined") {
-      const hash = window.location.hash;
-      const match = hash.match(/^#step-(\d+)$/);
-      if (match) {
-        const parsed = parseInt(match[1], 10) - 1;
-        if (parsed >= 0 && parsed < blocks.length) return parsed;
-      }
-    }
-    return 0;
-  });
+  // First client render must match the static export; restore the URL after hydration.
+  const [currentStep, setCurrentStep] = useState(0);
+  const [hashReady, setHashReady] = useState(false);
   const [direction, setDirection] = useState<"forward" | "back">("forward");
   const [animating, setAnimating] = useState(false);
   const contentRef = useRef<HTMLDivElement>(null);
@@ -34,13 +26,23 @@ export function LessonStepper({ blocks, onFinish }: LessonStepperProps) {
   const recapIndex = blocks.findIndex((b) => b.type === "recap");
   const isLastStep = currentStep === totalSteps - 1;
 
-  // Sync hash on step change
   useEffect(() => {
+    const match = window.location.hash.match(/^#step-(\d+)$/);
+    if (match) {
+      const parsed = parseInt(match[1], 10) - 1;
+      if (parsed >= 0 && parsed < blocks.length) setCurrentStep(parsed);
+    }
+    setHashReady(true);
+  }, [blocks.length]);
+
+  // Do not overwrite the incoming deep link before restoring it.
+  useEffect(() => {
+    if (!hashReady) return;
     const newHash = `#step-${currentStep + 1}`;
     if (window.location.hash !== newHash) {
       window.history.replaceState(null, "", newHash);
     }
-  }, [currentStep]);
+  }, [currentStep, hashReady]);
 
   // Listen for popstate (browser back/forward)
   useEffect(() => {
@@ -95,6 +97,7 @@ export function LessonStepper({ blocks, onFinish }: LessonStepperProps) {
   // Keyboard navigation
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {
+      if (e.defaultPrevented || (e.target instanceof Element && e.target.closest('[role="dialog"], [contenteditable="true"]'))) return;
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement || e.target instanceof HTMLSelectElement) return;
       if (e.key === "ArrowRight") {
         e.preventDefault();

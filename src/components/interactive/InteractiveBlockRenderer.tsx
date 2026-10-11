@@ -238,8 +238,9 @@ function VectorPlayground() {
   const [baseX, setBaseX] = useState(0);
   const [baseY, setBaseY] = useState(0);
 
-  const start = scalePoint({ x: baseX, y: baseY }, -6, 6, -6, 6);
-  const end = scalePoint({ x: baseX + x, y: baseY + y }, -6, 6, -6, 6);
+  const extent = Math.max(6, Math.abs(baseX), Math.abs(baseY), Math.abs(baseX + x), Math.abs(baseY + y)) + 1;
+  const start = scalePoint({ x: baseX, y: baseY }, -extent, extent, -extent, extent);
+  const end = scalePoint({ x: baseX + x, y: baseY + y }, -extent, extent, -extent, extent);
   const length = Math.sqrt(x * x + y * y).toFixed(2);
 
   return (
@@ -274,7 +275,7 @@ function VectorPlayground() {
           />
         </label>
       </div>
-      <GraphFrame xMax={6} xMin={-6} yMax={6} yMin={-6}>
+      <GraphFrame xMax={extent} xMin={-extent} yMax={extent} yMin={-extent}>
         <line className={styles.vectorLine} x1={start.x} x2={end.x} y1={start.y} y2={end.y} />
         <circle className={styles.point} cx={start.x} cy={start.y} r="4" />
         <circle className={styles.pointAccent} cx={end.x} cy={end.y} r="5" />
@@ -521,6 +522,7 @@ function VectorOperationsExplorer() {
     { point: { x: bx * scale, y: by * scale }, className: styles.curveMutedLine },
     { point: sum, className: styles.highlightLineSvg },
   ];
+  const extent = Math.max(6, ...vectors.flatMap(({point}) => [Math.abs(point.x), Math.abs(point.y)])) + 1;
 
   return (
     <div className={styles.panel}>
@@ -546,10 +548,10 @@ function VectorOperationsExplorer() {
           <input max={2} min={-2} onChange={(event) => setScale(Number(event.target.value))} step={0.1} type="range" value={scale} />
         </label>
       </div>
-      <GraphFrame xMax={6} xMin={-6} yMax={6} yMin={-6}>
+      <GraphFrame xMax={extent} xMin={-extent} yMax={extent} yMin={-extent}>
         {vectors.map((vector, index) => {
-          const start = scalePoint({ x: 0, y: 0 }, -6, 6, -6, 6);
-          const end = scalePoint(vector.point, -6, 6, -6, 6);
+          const start = scalePoint({ x: 0, y: 0 }, -extent, extent, -extent, extent);
+          const end = scalePoint(vector.point, -extent, extent, -extent, extent);
           return <line className={vector.className} key={index} x1={start.x} x2={end.x} y1={start.y} y2={end.y} />;
         })}
       </GraphFrame>
@@ -620,6 +622,7 @@ function MatrixTransformExplorer() {
     { x: 0, y: 0 },
   ];
   const transformed = square.map((point) => applyMatrix(matrix, point));
+  const extent = Math.max(5, ...transformed.flatMap(point => [Math.abs(point.x), Math.abs(point.y)])) + 1;
 
   return (
     <div className={styles.panel}>
@@ -636,9 +639,9 @@ function MatrixTransformExplorer() {
           </label>
         ))}
       </div>
-      <GraphFrame xMax={5} xMin={-5} yMax={5} yMin={-5}>
-        <path className={styles.curveMuted} d={pathFromPoints(square, -5, 5, -5, 5)} />
-        <path className={styles.curve} d={pathFromPoints(transformed, -5, 5, -5, 5)} />
+      <GraphFrame xMax={extent} xMin={-extent} yMax={extent} yMin={-extent}>
+        <path className={styles.curveMuted} d={pathFromPoints(square, -extent, extent, -extent, extent)} />
+        <path className={styles.curve} d={pathFromPoints(transformed, -extent, extent, -extent, extent)} />
       </GraphFrame>
       <div className={styles.numberGrid}>
         <NumberRow label="First column" value={`(${a.toFixed(1)}, ${c.toFixed(1)})`} />
