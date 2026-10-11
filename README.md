@@ -1,102 +1,74 @@
 # Math Atlas
 
-A calm, beginner-first educational web app built with Next.js App Router to help complete beginners build intuition for calculus and linear algebra.
+<!-- WORKSPACE-RECONCILIATION:2026-10-10 -->
 
-## What this project includes
+Reconciliation 2026-10-10: [current details and actual task links](<docs/WORKSPACE_RECONCILIATION.md>) · [flow plans and scoped results](<docs/APP_FLOWS.md>). Historical audit instructions below retain their dates; the linked current records govern next work.
 
-- A static-export-ready Next.js App Router site
-- Typed curriculum architecture for 18 authored lessons across foundations, calculus, linear algebra, and bridge topics
-- Reusable lesson blocks for intuition, visuals, interactives, real-life examples, formal peeks, confusions, recaps, and gentle checks
-- SVG-based interactive explorations and optional mini-checks
-- Responsive, accessible UI with keyboard-friendly controls and reduced-motion support
+A calm, visual curriculum that helps beginners build intuition for calculus and linear algebra.
 
-## Main routes
+![Actual production vector exploration after boundary repairs](docs/images/functional-vector-sum.jpg)
 
-- `/` landing page
-- `/how-to-use` how the site works
-- `/roadmap` concept map and learner pathways
-- `/glossary` plain-English glossary
-- `/learn/foundations`
-- `/learn/calculus`
-- `/learn/linear-algebra`
-- `/connections`
-- Dynamic lesson pages under `/learn/[track]/[lesson]` and `/connections/[lesson]`
+## Current state
 
-## Tech choices
+**Functional static curriculum prototype; production acceptance pending.** The full USER-selected audit on 2026-10-07 exercised interactive controls on all 18 lesson routes (17 distinct exploration types), a complete introductory lesson, correct/incorrect quiz feedback, glossary search and roadmap filtering. Saved step links, modal keyboard behavior, empty-search feedback, diagram bounds and production startup were repaired and retested.
 
-- Next.js `16.2.2`
-- React `19.2.0`
-- TypeScript
-- App Router with static export via `output: "export"`
-- Custom CSS variables plus CSS Modules
-- Client components only where interaction is needed
-- Vitest + Testing Library for lightweight tests
+Ten tests, TypeScript and the normal static export pass. Actual production navigation and 28 exported HTML routes were checked. Physical Safari, screen-reader/touch acceptance and expert review of all curriculum/quiz mathematics remain unverified. Desktop viewport checks are not device passes. See [exact results](docs/FUNCTIONAL_AUDIT.md).
 
-## Getting started
+## What it includes
 
-Install dependencies:
+- Foundations, calculus, linear algebra and connection lessons with intuition, visual explanations, optional examples/notation, confusions and recaps.
+- Sliders, scenario buttons and dropdowns for functions, graphs, vectors, slope, accumulation, growth, optimization, transformations and dynamics.
+- Optional gentle checks with supportive correct/incorrect feedback.
+- A four-path roadmap and 15-term glossary with text search and linked lessons.
+- Keyboard lesson navigation, a resources drawer and reduced-motion support.
 
-```bash
-npm install
-```
+There are no accounts, server database, imports/exports, synchronized history or native Mac/iOS/Tauri/Electron targets. Lesson steps are encoded in bookmarkable URL hashes. Exploration settings, quiz answers and completion are temporary and reset on navigation/reload; persistent learner progress is not implemented.
 
-Run the local dev server:
+## Quick start
 
-```bash
+Requires Node.js 20.9 or newer and npm. No API key or backend is required.
+
+```sh
+npm ci --no-audit --no-fund
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Open [http://localhost:3000](http://localhost:3000). Start the recommended path, open Foundations, use Next/Back or arrow keys through a lesson, try its controls, and Finish. Search the glossary or select a roadmap path to learn nonlinearly.
 
-## Build and static export
+## Production export and local preview
 
-Create the production build and exported static site:
-
-```bash
+```sh
 npm run build
+npm run start
 ```
 
-Because the app uses Next.js static export mode, the generated static site is written to `out/` after the build completes.
+The build writes a static website to `out/`. Start serves it at `http://127.0.0.1:3000` using Node built-ins, with no new runtime dependency. Next's own `next start` cannot serve `output: "export"`; the start script was corrected accordingly.
 
-## Testing
+```sh
+npm run start -- --hostname 127.0.0.1 --port 4399
+```
 
-Run the test suite:
+Use this alternate port if 3000 is occupied. The server refuses missing exports with a build instruction. It serves HTML/assets, handles HEAD, returns the site's custom 404 and rejects non-read requests or paths outside the export. For deployment, publish `out/` to a static host with directory-index routing and a 404 page; hosting deployment was not performed.
 
-```bash
+The build uses Next's Google-font integration. The audited build succeeded with existing dependencies; a clean install/offline build was not verified.
+
+## Architecture and development
+
+Next.js 16 App Router / React 19 / TypeScript produce static HTML with client components where interaction is needed. Typed content under `src/content/` feeds shared lesson blocks, glossary and roadmap; no backend communication is required.
+
+```sh
 npm run test
-```
-
-Run a strict type check:
-
-```bash
 npm run typecheck
 ```
 
-## Project structure
+Expect 10 targeted curriculum/UI/hydration/diagram checks. They cover observed regressions and contracts, not comprehensive mathematical or accessibility certification.
 
-```text
-src/
-  app/                  App Router pages
-  components/           Layout, lesson, roadmap, glossary, and interactive UI
-  content/              Typed curriculum, glossary, roadmap, and track content
-  lib/                  Content access, validation, and hooks
-  tests/                Vitest coverage for content and UI behavior
-```
+To extend the curriculum, add a typed lesson to `src/content/tracks/`, link prerequisites and next lessons, add glossary terms and roadmap nodes, then run the validator/tests and inspect the exported flow. Rendering is in `src/components/`; routes are under `src/app/`.
 
-## Extending the curriculum
+## Next work
 
-The easiest way to add a new lesson is:
+**ONE Next Work — USER:** review a complete beginner learning path, the mathematics/quiz feedback and physical Safari layout/touch behavior; decide whether this is the intended product and whether durable learner progress is required. Better Workspace task `3f4d2aec-1be9-5fa7-84ad-7b180510d212`.
 
-1. Add the lesson entry in the relevant `src/content/tracks/*.ts` file.
-2. Link it from `prerequisites` and `nextLessons`.
-3. Add or update glossary terms in `src/content/glossary.ts` if new vocabulary is introduced.
-4. Add a roadmap node in `src/content/roadmap.ts` if it should appear in the concept map.
-5. Re-run `npm run test` and `npm run build`.
+Next engineering action: expand real-browser, screen-reader, reduced-motion and diagram boundary coverage (`9376593e-fcbe-522a-8f6e-f013cbba1326`). [Operational continuation](docs/NEXT_STEPS.md) includes exact flows and expected outcomes. It has a different purpose from the voice-learning app; no duplication, consolidation or archive decision was made.
 
-## Accessibility notes
-
-- Native form controls power the interactive inputs
-- Disclosures use semantic `<details>` / `<summary>`
-- Reduced-motion preferences are respected
-- Focus styles and skip links are included
-
+Actual flow captures are in `Media/` and registered in Better Workspace's project Media gallery. [Matching Notion project](https://app.notion.com/33baec944d3c80b3b6e7dae971c14d9e).
