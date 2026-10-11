@@ -116,3 +116,6 @@ secrets/
 # Git maintenance: confirmed local files (retained on disk)
 # Local Better Workspace UI state and absolute workspace bindings
 /Project.betterproject
+
+# Generated state and local bindings, retained on disk
+/next-env.d.ts
