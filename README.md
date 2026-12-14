@@ -1,5 +1,7 @@
 # Math Atlas
 
+**[Open Math Atlas](https://zsturman.github.io/Learn-Math-Web-App/)** — free, runs in your browser, no account or tracking.
+
 <!-- WORKSPACE-RECONCILIATION:2026-10-10 -->
 
 Reconciliation 2026-10-10: [current details and actual task links](<docs/WORKSPACE_RECONCILIATION.md>) · [flow plans and scoped results](<docs/APP_FLOWS.md>). Historical audit instructions below retain their dates; the linked current records govern next work.
