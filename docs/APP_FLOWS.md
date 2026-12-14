@@ -11,9 +11,9 @@ Use the current plan correction and current [project next steps](WORKSPACE_RECON
 
 Latest evidence state: **executed_partial**. Documented actual web operations exist. Coverage is scoped/partial; the complete original candidate and all success/error/persistence assertions are not asserted as passed. Read the platform-specific result and remaining limits.
 
-Canonical result evidence: [result](</Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/FUNCTIONAL_AUDIT.md>)
+Canonical result evidence: [result](<docs/FUNCTIONAL_AUDIT.md>)
 
-Dated startup evidence: [Screenshot](</Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/evidence/workspace-audit-2026-10-10/AppLaunchAudit/2026-10-05/screenshots/2319a1f015ba.jpg>), [Log](</Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/evidence/workspace-audit-2026-10-10/AppLaunchAudit/2026-10-05/2319a1f015ba/server.log>)
+Dated startup evidence: [Screenshot](<docs/evidence/workspace-audit-2026-10-10/AppLaunchAudit/2026-10-05/screenshots/2319a1f015ba.jpg>), [Log](<docs/evidence/workspace-audit-2026-10-10/AppLaunchAudit/2026-10-05/2319a1f015ba/server.log>)
 
 Missing historical startup references: None.
 

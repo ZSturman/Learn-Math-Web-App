@@ -1,13 +1,13 @@
 {
   "project": "Learn Math Web App",
-  "projectPath": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App",
+  "projectPath": ".",
   "projectID": "957DA279-9AF9-47A4-98D2-708BC1C24653",
   "historicalAuditCovered": true,
   "type": "Web application",
   "organizationalSpace": false,
   "purpose": {
     "text": "A calm, visual curriculum that helps beginners build intuition for calculus and linear algebra.",
-    "source": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/README.md",
+    "source": "README.md",
     "confidence": "documented"
   },
   "nativeStatus": null,
@@ -35,28 +35,28 @@
     {
       "id": "9376593e-fcbe-522a-8f6e-f013cbba1326",
       "title": "Math Atlas — Expand real-browser, accessibility and SVG coverage",
-      "path": "/Users/zacharysturman/Workspace/To Do/Learn Math Web App — Unblock build validation in ..bw.md",
+      "path": "~/Workspace/To Do/Learn Math Web App — Unblock build validation in ..bw.md",
       "status": "open",
       "delegation": "AGENT"
     },
     {
       "id": "09b6c287-1202-5bf5-9734-b7d841fa0db5",
       "title": "Math Atlas — Decide durable learner progress scope",
-      "path": "/Users/zacharysturman/Workspace/To Do/Learn Math Web App — Prepare simulated app flows from startup evidence.bw.md",
+      "path": "~/Workspace/To Do/Learn Math Web App — Prepare simulated app flows from startup evidence.bw.md",
       "status": "open",
       "delegation": "USER + AGENT"
     },
     {
       "id": "3f4d2aec-1be9-5fa7-84ad-7b180510d212",
       "title": "Math Atlas — USER review curriculum and physical Safari",
-      "path": "/Users/zacharysturman/Workspace/To Do/Learn Math Web App — Validate the documented primary flow from layout.tsx.bw.md",
+      "path": "~/Workspace/To Do/Learn Math Web App — Validate the documented primary flow from layout.tsx.bw.md",
       "status": "open",
       "delegation": "USER"
     },
     {
       "id": "565c458c-c9b0-54d9-971d-c96f123b3879",
       "title": "Math Atlas — Completed curriculum and UI regression checks",
-      "path": "/Users/zacharysturman/Workspace/To Do/Learn Math Web App — Run isolated curriculum.test checks.bw.md",
+      "path": "~/Workspace/To Do/Learn Math Web App — Run isolated curriculum.test checks.bw.md",
       "status": "completed",
       "delegation": "AGENT"
     }
@@ -65,17 +65,17 @@
   "flows": [
     {
       "key": "2319a1f015ba",
-      "plan": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/APP_FLOWS.md#flow-2319a1f015ba",
-      "index": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/APP_FLOW_INDEX.json",
+      "plan": "docs/APP_FLOWS.md#flow-2319a1f015ba",
+      "index": "docs/APP_FLOW_INDEX.json",
       "state": "executed_partial",
       "results": [
-        "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/FUNCTIONAL_AUDIT.md"
+        "docs/FUNCTIONAL_AUDIT.md"
       ]
     }
   ],
   "validation": [
     {
-      "path": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/FUNCTIONAL_AUDIT.md",
+      "path": "docs/FUNCTIONAL_AUDIT.md",
       "scope": "Dated recorded results, not a new execution"
     }
   ],
@@ -87,7 +87,7 @@
     "EvidenceConfidence": "Medium"
   },
   "nextAgentAction": {
-    "body": "## Current state\n\nFull web audit: all 18 lesson routes/17 exploration types, complete intro lesson, quiz wrong/correct feedback, glossary search/clear, roadmap four paths, saved-step reload/cold open, error pages and real static production navigation PASS after repairs. Ten tests/typecheck/static export PASS; 28 export routes served. Hash-step retention only; controls/answers/completion reset with no durable progress. Physical Safari and educator/full accessibility acceptance unverified. Functional static curriculum prototype; not production certified, no archive decision.\n\n## Agent subtasks\n\n- [ ] After the repaired hydration/modal/three diagram regressions, broaden Safari/Chrome, keyboard/screen-reader, focus restoration, reduced-motion and SVG-domain cases.\n- [ ] Verify all authored math outputs and diagrams against independent expectations, including negative/singular/boundary states; finite changing controls alone do not prove the mathematics.\n- [ ] Use docs/NEXT_STEPS.md and retain static export startup; capture actual failures, not another inventory or launch pass.\n\n## Evidence\n\n- /Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/FUNCTIONAL_AUDIT.md\n- /Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/NEXT_STEPS.md\n- /Users/zacharysturman/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-functional-checks.json",
+    "body": "## Current state\n\nFull web audit: all 18 lesson routes/17 exploration types, complete intro lesson, quiz wrong/correct feedback, glossary search/clear, roadmap four paths, saved-step reload/cold open, error pages and real static production navigation PASS after repairs. Ten tests/typecheck/static export PASS; 28 export routes served. Hash-step retention only; controls/answers/completion reset with no durable progress. Physical Safari and educator/full accessibility acceptance unverified. Functional static curriculum prototype; not production certified, no archive decision.\n\n## Agent subtasks\n\n- [ ] After the repaired hydration/modal/three diagram regressions, broaden Safari/Chrome, keyboard/screen-reader, focus restoration, reduced-motion and SVG-domain cases.\n- [ ] Verify all authored math outputs and diagrams against independent expectations, including negative/singular/boundary states; finite changing controls alone do not prove the mathematics.\n- [ ] Use docs/NEXT_STEPS.md and retain static export startup; capture actual failures, not another inventory or launch pass.\n\n## Evidence\n\n- docs/FUNCTIONAL_AUDIT.md\n- docs/NEXT_STEPS.md\n- ~/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-functional-checks.json",
     "dependencies": [],
     "extraFrontMatter": [
       "action-metadata: \"{\\\"isNextWork\\\":false,\\\"requirements\\\":[\\\"Coding Agent\\\",\\\"Browser\\\",\\\"Node.js\\\"],\\\"category\\\":\\\"Functional audit\\\",\\\"priority\\\":\\\"P1\\\",\\\"tags\\\":[\\\"TESTING\\\",\\\"WEB\\\"],\\\"estimatedEffort\\\":\\\"45–90 minutes\\\",\\\"version\\\":1,\\\"fingerprint\\\":\\\"audit:6b768bb4-4a34-5483-bbdf-724383d41866\\\",\\\"delegation\\\":\\\"AGENT\\\",\\\"blockedBy\\\":[],\\\"reason\\\":\\\"Full web audit: all 18 lesson routes\\\\\\/17 exploration types, complete intro lesson, quiz wrong\\\\\\/correct feedback, glossary search\\\\\\/clear, roadmap four paths, saved-step reload\\\\\\/cold open, error pages and real static production navigation PASS after repairs. Ten tests\\\\\\/typecheck\\\\\\/static export PASS; 28 export routes served. Hash-step retention only; controls\\\\\\/answers\\\\\\/completion reset with no durable progress. Physical Safari and educator\\\\\\/full accessibility acceptance unverified. Functional static curriculum prototype; not production certified, no archive decision.\\\",\\\"agentExecutability\\\":90,\\\"evidence\\\":[\\\"\\\\\\/Users\\\\\\/zacharysturman\\\\\\/Workspace\\\\\\/Projects\\\\\\/Learn Math Web App\\\\\\/docs\\\\\\/FUNCTIONAL_AUDIT.md\\\",\\\"\\\\\\/Users\\\\\\/zacharysturman\\\\\\/Library\\\\\\/Logs\\\\\\/BetterWorkspace\\\\\\/FunctionalAudit\\\\\\/2026-10-05\\\\\\/learn-math-functional-checks.json\\\"],\\\"agentSubtasks\\\":[\\\"After the repaired hydration\\\\\\/modal\\\\\\/three diagram regressions, broaden Safari\\\\\\/Chrome, keyboard\\\\\\/screen-reader, focus restoration, reduced-motion and SVG-domain cases.\\\",\\\"Verify all authored math outputs and diagrams against independent expectations, including negative\\\\\\/singular\\\\\\/boundary states; finite changing controls alone do not prove the mathematics.\\\",\\\"Use docs\\\\\\/NEXT_STEPS.md and retain static export startup; capture actual failures, not another inventory or launch pass.\\\"],\\\"isNextAgentAction\\\":true,\\\"isNextUserAction\\\":false,\\\"actionScore\\\":71,\\\"humanInvolvement\\\":20,\\\"userSubtasks\\\":[]}\""
@@ -107,8 +107,8 @@
       "delegation": "AGENT",
       "estimatedEffort": "45–90 minutes",
       "evidence": [
-        "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/FUNCTIONAL_AUDIT.md",
-        "/Users/zacharysturman/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-functional-checks.json"
+        "docs/FUNCTIONAL_AUDIT.md",
+        "~/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-functional-checks.json"
       ],
       "fingerprint": "audit:6b768bb4-4a34-5483-bbdf-724383d41866",
       "humanInvolvement": 20,
@@ -130,7 +130,7 @@
       "version": 1
     },
     "notionPageID": "",
-    "path": "/Users/zacharysturman/Workspace/To Do/Learn Math Web App — Unblock build validation in ..bw.md",
+    "path": "~/Workspace/To Do/Learn Math Web App — Unblock build validation in ..bw.md",
     "priority": "high",
     "projectPath": "Projects/Learn Math Web App",
     "sha256": "0ff466e5c9429bea08e1454a41beff83e5af46e2898b7f63e0e05d47b104e219",
@@ -139,7 +139,7 @@
     "title": "Math Atlas — Expand real-browser, accessibility and SVG coverage"
   },
   "nextUserAction": {
-    "body": "## Current state\n\nFull web audit: all 18 lesson routes/17 exploration types, complete intro lesson, quiz wrong/correct feedback, glossary search/clear, roadmap four paths, saved-step reload/cold open, error pages and real static production navigation PASS after repairs. Ten tests/typecheck/static export PASS; 28 export routes served. Hash-step retention only; controls/answers/completion reset with no durable progress. Physical Safari and educator/full accessibility acceptance unverified. Functional static curriculum prototype; not production certified, no archive decision.\n\n## USER testing\n\n- [ ] Complete the beginner learning path and review all 18 lessons/quiz feedback for mathematical accuracy, notation, pacing and usefulness.\n- [ ] Test lesson controls, resources, glossary and roadmap in physical iPhone/iPad Safari when available. Report browser/device/action and smallest error; viewport emulation is not a device pass.\n- [ ] Decide product/experiment/consolidation/archive candidacy and whether bookmark-only step retention is enough or durable learner progress is required.\n\n## Evidence\n\n- /Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/FUNCTIONAL_AUDIT.md\n- /Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/NEXT_STEPS.md\n- /Users/zacharysturman/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-functional-checks.json",
+    "body": "## Current state\n\nFull web audit: all 18 lesson routes/17 exploration types, complete intro lesson, quiz wrong/correct feedback, glossary search/clear, roadmap four paths, saved-step reload/cold open, error pages and real static production navigation PASS after repairs. Ten tests/typecheck/static export PASS; 28 export routes served. Hash-step retention only; controls/answers/completion reset with no durable progress. Physical Safari and educator/full accessibility acceptance unverified. Functional static curriculum prototype; not production certified, no archive decision.\n\n## USER testing\n\n- [ ] Complete the beginner learning path and review all 18 lessons/quiz feedback for mathematical accuracy, notation, pacing and usefulness.\n- [ ] Test lesson controls, resources, glossary and roadmap in physical iPhone/iPad Safari when available. Report browser/device/action and smallest error; viewport emulation is not a device pass.\n- [ ] Decide product/experiment/consolidation/archive candidacy and whether bookmark-only step retention is enough or durable learner progress is required.\n\n## Evidence\n\n- docs/FUNCTIONAL_AUDIT.md\n- docs/NEXT_STEPS.md\n- ~/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-functional-checks.json",
     "dependencies": [],
     "extraFrontMatter": [
       "action-metadata: \"{\\\"isNextWork\\\":true,\\\"requirements\\\":[\\\"Human Judgment\\\",\\\"Browser\\\",\\\"Physical Device\\\"],\\\"category\\\":\\\"User validation\\\",\\\"priority\\\":\\\"P2\\\",\\\"tags\\\":[\\\"TESTING\\\",\\\"WEB\\\"],\\\"estimatedEffort\\\":\\\"45–90 minutes\\\",\\\"version\\\":1,\\\"fingerprint\\\":\\\"audit:46d64786-d4ac-571e-8c99-5cf271170e37\\\",\\\"delegation\\\":\\\"USER\\\",\\\"blockedBy\\\":[],\\\"reason\\\":\\\"Full web audit: all 18 lesson routes\\\\\\/17 exploration types, complete intro lesson, quiz wrong\\\\\\/correct feedback, glossary search\\\\\\/clear, roadmap four paths, saved-step reload\\\\\\/cold open, error pages and real static production navigation PASS after repairs. Ten tests\\\\\\/typecheck\\\\\\/static export PASS; 28 export routes served. Hash-step retention only; controls\\\\\\/answers\\\\\\/completion reset with no durable progress. Physical Safari and educator\\\\\\/full accessibility acceptance unverified. Functional static curriculum prototype; not production certified, no archive decision.\\\",\\\"agentExecutability\\\":30,\\\"evidence\\\":[\\\"\\\\\\/Users\\\\\\/zacharysturman\\\\\\/Workspace\\\\\\/Projects\\\\\\/Learn Math Web App\\\\\\/docs\\\\\\/FUNCTIONAL_AUDIT.md\\\",\\\"\\\\\\/Users\\\\\\/zacharysturman\\\\\\/Library\\\\\\/Logs\\\\\\/BetterWorkspace\\\\\\/FunctionalAudit\\\\\\/2026-10-05\\\\\\/learn-math-functional-checks.json\\\"],\\\"agentSubtasks\\\":[],\\\"isNextAgentAction\\\":false,\\\"isNextUserAction\\\":true,\\\"actionScore\\\":55,\\\"humanInvolvement\\\":95,\\\"userSubtasks\\\":[\\\"Complete the beginner learning path and review all 18 lessons\\\\\\/quiz feedback for mathematical accuracy, notation, pacing and usefulness.\\\",\\\"Test lesson controls, resources, glossary and roadmap in physical iPhone\\\\\\/iPad Safari when available. Report browser\\\\\\/device\\\\\\/action and smallest error; viewport emulation is not a device pass.\\\",\\\"Decide product\\\\\\/experiment\\\\\\/consolidation\\\\\\/archive candidacy and whether bookmark-only step retention is enough or durable learner progress is required.\\\"]}\""
@@ -155,8 +155,8 @@
       "delegation": "USER",
       "estimatedEffort": "45–90 minutes",
       "evidence": [
-        "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/FUNCTIONAL_AUDIT.md",
-        "/Users/zacharysturman/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-functional-checks.json"
+        "docs/FUNCTIONAL_AUDIT.md",
+        "~/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-functional-checks.json"
       ],
       "fingerprint": "audit:46d64786-d4ac-571e-8c99-5cf271170e37",
       "humanInvolvement": 95,
@@ -182,7 +182,7 @@
       "version": 1
     },
     "notionPageID": "",
-    "path": "/Users/zacharysturman/Workspace/To Do/Learn Math Web App — Validate the documented primary flow from layout.tsx.bw.md",
+    "path": "~/Workspace/To Do/Learn Math Web App — Validate the documented primary flow from layout.tsx.bw.md",
     "priority": "medium",
     "projectPath": "Projects/Learn Math Web App",
     "sha256": "8421d60571aba2cbaf55ed5a160f08082b5bee963afd8361e845dbacbbdd41d8",
@@ -191,7 +191,7 @@
     "title": "Math Atlas — USER review curriculum and physical Safari"
   },
   "nextWork": {
-    "body": "## Current state\n\nFull web audit: all 18 lesson routes/17 exploration types, complete intro lesson, quiz wrong/correct feedback, glossary search/clear, roadmap four paths, saved-step reload/cold open, error pages and real static production navigation PASS after repairs. Ten tests/typecheck/static export PASS; 28 export routes served. Hash-step retention only; controls/answers/completion reset with no durable progress. Physical Safari and educator/full accessibility acceptance unverified. Functional static curriculum prototype; not production certified, no archive decision.\n\n## USER testing\n\n- [ ] Complete the beginner learning path and review all 18 lessons/quiz feedback for mathematical accuracy, notation, pacing and usefulness.\n- [ ] Test lesson controls, resources, glossary and roadmap in physical iPhone/iPad Safari when available. Report browser/device/action and smallest error; viewport emulation is not a device pass.\n- [ ] Decide product/experiment/consolidation/archive candidacy and whether bookmark-only step retention is enough or durable learner progress is required.\n\n## Evidence\n\n- /Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/FUNCTIONAL_AUDIT.md\n- /Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/NEXT_STEPS.md\n- /Users/zacharysturman/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-functional-checks.json",
+    "body": "## Current state\n\nFull web audit: all 18 lesson routes/17 exploration types, complete intro lesson, quiz wrong/correct feedback, glossary search/clear, roadmap four paths, saved-step reload/cold open, error pages and real static production navigation PASS after repairs. Ten tests/typecheck/static export PASS; 28 export routes served. Hash-step retention only; controls/answers/completion reset with no durable progress. Physical Safari and educator/full accessibility acceptance unverified. Functional static curriculum prototype; not production certified, no archive decision.\n\n## USER testing\n\n- [ ] Complete the beginner learning path and review all 18 lessons/quiz feedback for mathematical accuracy, notation, pacing and usefulness.\n- [ ] Test lesson controls, resources, glossary and roadmap in physical iPhone/iPad Safari when available. Report browser/device/action and smallest error; viewport emulation is not a device pass.\n- [ ] Decide product/experiment/consolidation/archive candidacy and whether bookmark-only step retention is enough or durable learner progress is required.\n\n## Evidence\n\n- docs/FUNCTIONAL_AUDIT.md\n- docs/NEXT_STEPS.md\n- ~/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-functional-checks.json",
     "dependencies": [],
     "extraFrontMatter": [
       "action-metadata: \"{\\\"isNextWork\\\":true,\\\"requirements\\\":[\\\"Human Judgment\\\",\\\"Browser\\\",\\\"Physical Device\\\"],\\\"category\\\":\\\"User validation\\\",\\\"priority\\\":\\\"P2\\\",\\\"tags\\\":[\\\"TESTING\\\",\\\"WEB\\\"],\\\"estimatedEffort\\\":\\\"45–90 minutes\\\",\\\"version\\\":1,\\\"fingerprint\\\":\\\"audit:46d64786-d4ac-571e-8c99-5cf271170e37\\\",\\\"delegation\\\":\\\"USER\\\",\\\"blockedBy\\\":[],\\\"reason\\\":\\\"Full web audit: all 18 lesson routes\\\\\\/17 exploration types, complete intro lesson, quiz wrong\\\\\\/correct feedback, glossary search\\\\\\/clear, roadmap four paths, saved-step reload\\\\\\/cold open, error pages and real static production navigation PASS after repairs. Ten tests\\\\\\/typecheck\\\\\\/static export PASS; 28 export routes served. Hash-step retention only; controls\\\\\\/answers\\\\\\/completion reset with no durable progress. Physical Safari and educator\\\\\\/full accessibility acceptance unverified. Functional static curriculum prototype; not production certified, no archive decision.\\\",\\\"agentExecutability\\\":30,\\\"evidence\\\":[\\\"\\\\\\/Users\\\\\\/zacharysturman\\\\\\/Workspace\\\\\\/Projects\\\\\\/Learn Math Web App\\\\\\/docs\\\\\\/FUNCTIONAL_AUDIT.md\\\",\\\"\\\\\\/Users\\\\\\/zacharysturman\\\\\\/Library\\\\\\/Logs\\\\\\/BetterWorkspace\\\\\\/FunctionalAudit\\\\\\/2026-10-05\\\\\\/learn-math-functional-checks.json\\\"],\\\"agentSubtasks\\\":[],\\\"isNextAgentAction\\\":false,\\\"isNextUserAction\\\":true,\\\"actionScore\\\":55,\\\"humanInvolvement\\\":95,\\\"userSubtasks\\\":[\\\"Complete the beginner learning path and review all 18 lessons\\\\\\/quiz feedback for mathematical accuracy, notation, pacing and usefulness.\\\",\\\"Test lesson controls, resources, glossary and roadmap in physical iPhone\\\\\\/iPad Safari when available. Report browser\\\\\\/device\\\\\\/action and smallest error; viewport emulation is not a device pass.\\\",\\\"Decide product\\\\\\/experiment\\\\\\/consolidation\\\\\\/archive candidacy and whether bookmark-only step retention is enough or durable learner progress is required.\\\"]}\""
@@ -207,8 +207,8 @@
       "delegation": "USER",
       "estimatedEffort": "45–90 minutes",
       "evidence": [
-        "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/FUNCTIONAL_AUDIT.md",
-        "/Users/zacharysturman/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-functional-checks.json"
+        "docs/FUNCTIONAL_AUDIT.md",
+        "~/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-functional-checks.json"
       ],
       "fingerprint": "audit:46d64786-d4ac-571e-8c99-5cf271170e37",
       "humanInvolvement": 95,
@@ -234,7 +234,7 @@
       "version": 1
     },
     "notionPageID": "",
-    "path": "/Users/zacharysturman/Workspace/To Do/Learn Math Web App — Validate the documented primary flow from layout.tsx.bw.md",
+    "path": "~/Workspace/To Do/Learn Math Web App — Validate the documented primary flow from layout.tsx.bw.md",
     "priority": "medium",
     "projectPath": "Projects/Learn Math Web App",
     "sha256": "8421d60571aba2cbaf55ed5a160f08082b5bee963afd8361e845dbacbbdd41d8",
@@ -245,10 +245,10 @@
   "ownerDecisions": [
     "Choose the intended local lifecycle status/phase. Native values: unset / unset. Bound Notion values: unset / unset; preserve current values until reviewed.",
     "Review native stored versus current Notion next-work categories through the owning workflow; preserve pending graph edits. Native stored: ['Configuration']; Notion: ['Testing', 'Documentation', 'API Design', 'Planning']. Selected task actions below are separate from these category fields.",
-    "Review chronology for Next Work (page 33baec94-4d3c-80b3-b6e7-dae971c14d9e, field %3AGLI): No reliable latest local field time, contradictory draft/service values, or dates fall inside the remote change interval. Preserve existing values. Local and remote values/recovery are retained in /Users/zacharysturman/Workspace/Projects/_Workspace Audit/2026-10-10/owner-local-reconciliation/chronology-conflicts.json. A missing Send receipt does not invalidate the Notion value.",
-    "Review chronology for work log (page 33baec94-4d3c-80b3-b6e7-dae971c14d9e, field %5DcMd): Relation has no reliable individual local edit history. Preserve existing relationships. Local and remote values/recovery are retained in /Users/zacharysturman/Workspace/Projects/_Workspace Audit/2026-10-10/owner-local-reconciliation/chronology-conflicts.json. A missing Send receipt does not invalidate the Notion value."
+    "Review chronology for Next Work (page 33baec94-4d3c-80b3-b6e7-dae971c14d9e, field %3AGLI): No reliable latest local field time, contradictory draft/service values, or dates fall inside the remote change interval. Preserve existing values. Local and remote values/recovery are retained in ~/Workspace/Projects/_Workspace Audit/2026-10-10/owner-local-reconciliation/chronology-conflicts.json. A missing Send receipt does not invalidate the Notion value.",
+    "Review chronology for work log (page 33baec94-4d3c-80b3-b6e7-dae971c14d9e, field %5DcMd): Relation has no reliable individual local edit history. Preserve existing relationships. Local and remote values/recovery are retained in ~/Workspace/Projects/_Workspace Audit/2026-10-10/owner-local-reconciliation/chronology-conflicts.json. A missing Send receipt does not invalidate the Notion value."
   ],
-  "canonicalDetails": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/WORKSPACE_RECONCILIATION.md",
-  "canonicalStructuredDetails": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/WORKSPACE_RECONCILIATION.json",
+  "canonicalDetails": "docs/WORKSPACE_RECONCILIATION.md",
+  "canonicalStructuredDetails": "docs/WORKSPACE_RECONCILIATION.json",
   "outcome": "owner_review"
 }

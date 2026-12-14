@@ -5,11 +5,11 @@
     {
       "key": "2319a1f015ba",
       "project": "Learn Math Web App",
-      "projectPath": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App",
+      "projectPath": ".",
       "appName": "beginner-first-math-atlas",
       "platform": "web",
       "purpose": "A calm, beginner-first educational web app built with Next.js App Router to help complete beginners build intuition for calculus and linear algebra.",
-      "purposeEvidence": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/README.md",
+      "purposeEvidence": "README.md",
       "status": "opened",
       "candidateFlow": "Open a chapter, complete one fixture practice item, inspect feedback, and reload to verify progress and error feedback.",
       "fixtureRequirements": "Synthetic data and isolated storage. Use mock/emulator auth, API, mail and paid-provider endpoints. No live automation, deletion of user data, or external submissions.",
@@ -23,7 +23,7 @@
         "Project": "Learn Math Web App",
         "App": "beginner-first-math-atlas",
         "Platform": "web",
-        "Path": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App",
+        "Path": ".",
         "Status": "opened",
         "Purpose": "A calm, beginner-first educational web app built with Next.js App Router to help complete beginners build intuition for calculus and linear algebra.",
         "ProductionReadiness": "Startup evidence only; candidate flows not run. Production acceptance is not established.",
@@ -34,18 +34,18 @@
         "NextUserAction": "Review the app purpose and screenshot; decide whether to ship it, retain it as an experiment, consolidate it, or nominate it for archival. Supply required account/device judgment after automated fixtures pass.",
         "Disposition": "Retain pending flow and product-purpose review; no completion/archive claim.",
         "DuplicateFrontendKeys": "",
-        "Screenshot": "/Users/zacharysturman/Library/Logs/BetterWorkspace/AppLaunchAudit/2026-10-05/screenshots/2319a1f015ba.jpg",
+        "Screenshot": "~/Library/Logs/BetterWorkspace/AppLaunchAudit/2026-10-05/screenshots/2319a1f015ba.jpg",
         "StartCommand": "npm run dev -- --hostname 127.0.0.1 --port 4345",
-        "Log": "/Users/zacharysturman/Library/Logs/BetterWorkspace/AppLaunchAudit/2026-10-05/2319a1f015ba/server.log"
+        "Log": "~/Library/Logs/BetterWorkspace/AppLaunchAudit/2026-10-05/2319a1f015ba/server.log"
       },
-      "componentPath": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App",
-      "canonicalPlan": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/APP_FLOWS.md#flow-2319a1f015ba",
-      "canonicalIndex": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/APP_FLOW_INDEX.json",
+      "componentPath": ".",
+      "canonicalPlan": "docs/APP_FLOWS.md#flow-2319a1f015ba",
+      "canonicalIndex": "docs/APP_FLOW_INDEX.json",
       "originalFlowExecuted": false,
       "latestResult": "executed_partial",
       "sourceSection": "Learn Math Web App / beginner-first-math-atlas (web)\n\nPurpose: A calm, beginner-first educational web app built with Next.js App Router to help complete beginners build intuition for calculus and linear algebra.\n\nStartup: **opened**. Startup evidence only; candidate flows not run. Production acceptance is not established.\n\nCandidate flow: Open a chapter, complete one fixture practice item, inspect feedback, and reload to verify progress and error feedback.\n\nFixture setup: Synthetic data and isolated storage. Use mock/emulator auth, API, mail and paid-provider endpoints. No live automation, deletion of user data, or external submissions.\n\nAgent: Turn this candidate into a fixture-backed simulated flow with explicit assertions and capture its result.\n\nUser: Review the app purpose and screenshot; decide whether to ship it, retain it as an experiment, consolidate it, or nominate it for archival. Supply required account/device judgment after automated fixtures pass.",
       "resultEvidence": [
-        "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/FUNCTIONAL_AUDIT.md"
+        "docs/FUNCTIONAL_AUDIT.md"
       ],
       "executionScope": "Documented actual web operations exist. Coverage is scoped/partial; the complete original candidate and all success/error/persistence assertions are not asserted as passed. Read the platform-specific result and remaining limits.",
       "assertions": {
@@ -59,8 +59,8 @@
       "completeCandidateValidated": false,
       "userAcceptance": "unverified",
       "canonicalStartupEvidencePaths": {
-        "Screenshot": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/evidence/workspace-audit-2026-10-10/AppLaunchAudit/2026-10-05/screenshots/2319a1f015ba.jpg",
-        "Log": "/Users/zacharysturman/Workspace/Projects/Learn Math Web App/docs/evidence/workspace-audit-2026-10-10/AppLaunchAudit/2026-10-05/2319a1f015ba/server.log"
+        "Screenshot": "docs/evidence/workspace-audit-2026-10-10/AppLaunchAudit/2026-10-05/screenshots/2319a1f015ba.jpg",
+        "Log": "docs/evidence/workspace-audit-2026-10-10/AppLaunchAudit/2026-10-05/2319a1f015ba/server.log"
       },
       "missingStartupEvidencePaths": {},
       "resultDatesAsRecorded": [

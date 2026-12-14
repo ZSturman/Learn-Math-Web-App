@@ -34,4 +34,4 @@ npm run start -- --hostname 127.0.0.1 --port 4399
 
 Expect 10 passing tests and a static site. Install is documented but was not rerun cleanly in this pass. The build exports `out/`; Node's local static server replaces incompatible `next start`. No service/API credentials are needed.
 
-Own dev/static processes and working tabs are closed; viewport reset. Artifacts/backups/receipts: `/Users/zacharysturman/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-*`.
+Own dev/static processes and working tabs are closed; viewport reset. Artifacts/backups/receipts: `~/Library/Logs/BetterWorkspace/FunctionalAudit/2026-10-05/learn-math-*`.
