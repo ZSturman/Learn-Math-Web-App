@@ -1,8 +1,6 @@
 # Functional audit — 2026-10-07
 
-<!-- WORKSPACE-RECONCILIATION:2026-10-10 -->
 
-Reconciliation 2026-10-10: [current details and actual task links](<WORKSPACE_RECONCILIATION.md>) · [flow plans and scoped results](<APP_FLOWS.md>). Historical audit instructions below retain their dates; the linked current records govern next work.
 
 Full explicitly USER selected. Purpose: static intuition-first curriculum, distinct from the AI voice-teaching app. Classification: functional curriculum prototype pending learner/educator/device acceptance; not production-certified, no archive action.
 

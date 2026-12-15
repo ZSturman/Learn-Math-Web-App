@@ -1,8 +1,6 @@
 # Math Atlas continuation
 
-<!-- WORKSPACE-RECONCILIATION:2026-10-10 -->
 
-Reconciliation 2026-10-10: [current details and actual task links](<WORKSPACE_RECONCILIATION.md>) · [flow plans and scoped results](<APP_FLOWS.md>). Historical audit instructions below retain their dates; the linked current records govern next work.
 
 Updated 2026-10-07. Full audit explicitly USER selected. See [functional evidence](FUNCTIONAL_AUDIT.md); do not repeat the completed startup or 18-route control pass.
 

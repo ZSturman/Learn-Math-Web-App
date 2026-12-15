@@ -2,9 +2,7 @@
 
 **[Open Math Atlas](https://zsturman.github.io/Learn-Math-Web-App/)** — free, runs in your browser, no account or tracking.
 
-<!-- WORKSPACE-RECONCILIATION:2026-10-10 -->
 
-Reconciliation 2026-10-10: [current details and actual task links](<docs/WORKSPACE_RECONCILIATION.md>) · [flow plans and scoped results](<docs/APP_FLOWS.md>). Historical audit instructions below retain their dates; the linked current records govern next work.
 
 A calm, visual curriculum that helps beginners build intuition for calculus and linear algebra.
 
@@ -69,8 +67,4 @@ To extend the curriculum, add a typed lesson to `src/content/tracks/`, link prer
 
 ## Next work
 
-**ONE Next Work — USER:** review a complete beginner learning path, the mathematics/quiz feedback and physical Safari layout/touch behavior; decide whether this is the intended product and whether durable learner progress is required. Better Workspace task `3f4d2aec-1be9-5fa7-84ad-7b180510d212`.
-
-Next engineering action: expand real-browser, screen-reader, reduced-motion and diagram boundary coverage (`9376593e-fcbe-522a-8f6e-f013cbba1326`). [Operational continuation](docs/NEXT_STEPS.md) includes exact flows and expected outcomes. It has a different purpose from the voice-learning app; no duplication, consolidation or archive decision was made.
-
-Actual flow captures are in `Media/` and registered in Better Workspace's project Media gallery. [Matching Notion project](https://app.notion.com/33baec944d3c80b3b6e7dae971c14d9e).
+Planned: a review of a complete beginner learning path and of quiz feedback on a physical iPhone, a decision on whether learner progress should persist, and broader real-browser, screen-reader, reduced-motion and diagram tests. See [next steps](docs/NEXT_STEPS.md).
